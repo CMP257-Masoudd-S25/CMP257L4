@@ -1,0 +1,37 @@
+body {
+  background-color: #DFF2EB;        
+  font-family: Georgia, serif;
+}
+
+.header {
+  background-color: #7AB2D3;  
+  color: #ffffff;            
+}
+
+.footer {
+  background-color: #7AB2D3;  
+  color: #ffffff;            
+}
+
+.form{
+  background-color: #7AB2D3;  
+  border: 10px solid #B9E5E8;
+}
+
+h1 {
+  text-align: center;   
+  font-size: 28px;     
+}
+
+h2 {
+  font-size: 20px;     
+}
+
+label {
+  font-size: 14px;
+}
+
+input[type="text"], input[type="date"], input[type="time"], textarea, select {
+  padding: 10px;
+  margin: 8px
+}
